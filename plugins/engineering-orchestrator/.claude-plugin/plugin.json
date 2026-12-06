@@ -1,0 +1,22 @@
+{
+  "name": "engineering-orchestrator",
+  "displayName": "Engineering Orchestrator",
+  "version": "0.1.0",
+  "description": "Main-thread orchestrator agent and process skills for gated engineering work: requirements, design approval, implementation, verification, independent review and user acceptance, with routing to optional domain plugins.",
+  "author": {
+    "name": "Mehmet Ali Güneş"
+  },
+  "repository": "https://github.com/maliguness/ai-engineering-studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "engineering",
+    "orchestrator",
+    "workflow",
+    "gates",
+    "verification",
+    "agents"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.334"
+  }
+}

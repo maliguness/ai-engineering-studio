@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cad": {
+      "command": "<ABSOLUTE PATH TO YOUR LOCAL LAUNCHER PROGRAM>",
+      "args": [
+        "<ARGUMENT FOR YOUR LAUNCHER>"
+      ],
+      "env": {}
+    }
+  }
+}

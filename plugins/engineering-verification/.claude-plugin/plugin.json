@@ -1,0 +1,22 @@
+{
+  "name": "engineering-verification",
+  "displayName": "Engineering Verification",
+  "version": "0.1.0",
+  "description": "Verification discipline for engineering work: evidence ledger, independent review report template, deterministic checklists, acceptance criteria, and an optional Codex-based independent review step that never reports PASS when no independent review was performed.",
+  "author": {
+    "name": "Mehmet Ali Güneş"
+  },
+  "repository": "https://github.com/maliguness/ai-engineering-studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "engineering",
+    "verification",
+    "review",
+    "evidence",
+    "acceptance-criteria",
+    "agents"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.334"
+  }
+}

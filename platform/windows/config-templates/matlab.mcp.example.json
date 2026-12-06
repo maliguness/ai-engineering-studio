@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "matlab": {
+      "command": "<ABSOLUTE WINDOWS PATH TO THE MATLAB MCP SERVER EXECUTABLE>",
+      "args": [
+        "--matlab-root=<MATLAB INSTALLATION FOLDER>",
+        "--matlab-session-mode=new",
+        "--matlab-display-mode=nodesktop",
+        "--initial-working-folder=<WORKING FOLDER>",
+        "--disable-telemetry=true"
+      ],
+      "env": {}
+    }
+  }
+}

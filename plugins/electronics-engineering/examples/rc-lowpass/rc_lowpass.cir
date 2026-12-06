@@ -1,0 +1,9 @@
+* RC low-pass filter - synthetic teaching example, hand-written, NOT SIMULATED by the authors (UNVERIFIED)
+* Target: -3 dB corner near 500 Hz. R1 = 3.3k, C1 = 100n gives fc = 1/(2*pi*R1*C1) = 482.3 Hz (hand calculation).
+V1 in 0 AC 1
+R1 in out 3.3k
+C1 out 0 100n
+.ac dec 40 10 100k
+.meas AC gain_lf FIND Vdb(out) AT 10
+.meas AC fc_hz   WHEN Vdb(out)=-3
+.end

@@ -1,0 +1,1 @@
+One file per calculation, named `CALC-nn-<topic>.md`. Each file states the purpose, inputs with units and sources, the method and its reference, the steps, the result with units, a sanity check and the limits of validity. A script may sit beside it; keep scripts to the language standard library and print results to the screen.

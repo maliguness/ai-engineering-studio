@@ -1,0 +1,34 @@
+{
+  "name": "ai-engineering-studio",
+  "owner": {
+    "name": "Mehmet Ali Güneş"
+  },
+  "description": "AI Engineering Studio: engineering workflow plugins for Claude Code (orchestration, mechanical design, electronics/SPICE, control systems, independent verification). Third-party product names are used only to describe compatibility; no affiliation or endorsement is implied.",
+  "plugins": [
+    {
+      "name": "engineering-orchestrator",
+      "source": "./plugins/engineering-orchestrator",
+      "description": "Generic engineering workflow orchestration: requirements, design plan, approval gates and routing to the domain plugins. Optional research skill needs a Perplexity MCP server that you install yourself."
+    },
+    {
+      "name": "mechanical-engineering",
+      "source": "./plugins/mechanical-engineering",
+      "description": "Mechanical design method and CAD-independent calculation guidance. CAD-specific content is not part of this release; the optional `cad` MCP configuration template is a placeholder for your own server only, and that path is unverified."
+    },
+    {
+      "name": "electronics-engineering",
+      "source": "./plugins/electronics-engineering",
+      "description": "Circuit design and SPICE simulation workflows written for LTspice (a product of Analog Devices; not affiliated). Running simulations through a user-registered MCP server is experimental and unverified."
+    },
+    {
+      "name": "control-systems",
+      "source": "./plugins/control-systems",
+      "description": "Control systems analysis and design workflows for MATLAB and Simulink (trademarks of The MathWorks, Inc.; not affiliated). Requires your own MATLAB and Simulink licence and the MathWorks tooling installed from MathWorks."
+    },
+    {
+      "name": "engineering-verification",
+      "source": "./plugins/engineering-verification",
+      "description": "Independent review and verification workflow. Uses the OpenAI Codex CLI when it is installed; without it the plugin states that independent review was NOT performed and never reports a PASS."
+    }
+  ]
+}

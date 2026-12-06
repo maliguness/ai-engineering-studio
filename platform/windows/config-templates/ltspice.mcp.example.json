@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ltspice": {
+      "command": "<ABSOLUTE WINDOWS PATH TO YOUR LTSPICE MCP SERVER>",
+      "args": [
+        "<SERVER ARGUMENT FROM ITS DOCUMENTATION>",
+        "<WORKING DIRECTORY ARGUMENT FROM ITS DOCUMENTATION, IF IT HAS ONE>"
+      ],
+      "env": {}
+    }
+  }
+}

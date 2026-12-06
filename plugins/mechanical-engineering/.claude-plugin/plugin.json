@@ -1,0 +1,28 @@
+{
+  "name": "mechanical-engineering",
+  "displayName": "Mechanical Engineering",
+  "version": "0.1.0",
+  "description": "CAD-independent mechanical design method: requirements analysis, design plan, hand calculations, assembly and tolerance planning, FEA planning with analytic cross-checks, drawing planning and independent design review. No CAD execution is included or claimed.",
+  "author": {
+    "name": "Mehmet Ali Güneş"
+  },
+  "repository": "https://github.com/maliguness/ai-engineering-studio",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mechanical-engineering",
+    "design-planning",
+    "calculations",
+    "assembly",
+    "fea-planning",
+    "technical-drawing",
+    "design-review",
+    "agents"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.334"
+  },
+  "dependencies": [
+    "engineering-orchestrator",
+    "engineering-verification"
+  ]
+}

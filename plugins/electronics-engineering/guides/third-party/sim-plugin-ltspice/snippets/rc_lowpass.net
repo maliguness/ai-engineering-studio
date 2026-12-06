@@ -1,0 +1,9 @@
+* RC low-pass — 1 kHz -3 dB corner
+* Notice: modified copy of snippets/rc_lowpass.net from sim-plugin-ltspice v0.2.3 (Apache-2.0, Copyright (c) 2026 Weiqi Ji; see ../LICENSE). Changes: a notice comment line was added; a reference to the upstream command-line tool was removed from the title line.
+V1  in  0   AC 1 SINE(0 1 1k)
+R1  in  out 1.6k
+C1  out 0   100n
+.ac dec 20 10 100k
+.meas AC fc  WHEN Vdb(out)=-3
+.meas AC gain MAX Vdb(out)
+.end

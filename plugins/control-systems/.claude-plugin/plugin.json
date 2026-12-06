@@ -1,0 +1,26 @@
+{
+  "name": "control-systems",
+  "displayName": "Control Systems",
+  "version": "0.1.0",
+  "description": "Control-systems, numerical-computing and block-diagram agents (MATLAB engineer, Simulink engineer, control systems engineer) that work with a MATLAB and Simulink installation you provide. Ships no MathWorks software, skills or MCP server.",
+  "author": {
+    "name": "Mehmet Ali Güneş"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "control-systems",
+    "pid",
+    "stability",
+    "numerical-computing",
+    "block-diagram",
+    "robot-kinematics",
+    "engineering"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.334"
+  },
+  "dependencies": [
+    "engineering-orchestrator",
+    "engineering-verification"
+  ]
+}

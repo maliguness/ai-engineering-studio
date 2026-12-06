@@ -1,0 +1,25 @@
+{
+  "name": "electronics-engineering",
+  "displayName": "Electronics Engineering",
+  "version": "0.1.0",
+  "description": "Circuit design workflow for SPICE-class simulation: planner, builder, simulation engineer and independent reviewer agents with role guides. Circuit execution is EXPERIMENTAL / UNVERIFIED; you bring your own simulator and, optionally, your own MCP server.",
+  "author": {
+    "name": "Mehmet Ali Güneş"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "electronics",
+    "circuit-design",
+    "spice",
+    "ltspice",
+    "simulation",
+    "engineering-workflow"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.334"
+  },
+  "dependencies": [
+    "engineering-orchestrator",
+    "engineering-verification"
+  ]
+}

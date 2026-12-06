@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cad": {
+      "command": "<ABSOLUTE WINDOWS PATH TO YOUR OWN CAD MCP SERVER EXECUTABLE>",
+      "args": [
+        "<ARGUMENT FROM ITS DOCUMENTATION>"
+      ],
+      "env": {}
+    }
+  }
+}

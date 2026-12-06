@@ -1,0 +1,1 @@
+One report per item and review round, named `<item>-G5.md` (later rounds `<item>-G5-r02.md`). Only the reviewer writes here. Report format: the `g5-report` skill of the `engineering-verification` plugin.
